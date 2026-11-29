@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/hasgh34/scholarship-module/actions/workflows/ci.yml/badge.svg)](https://github.com/hasgh34/scholarship-module/actions/workflows/ci.yml)
 
-Модуль расчёта стипендии и рейтинга студента по заданным критериям (учебная практика по МДК 02.02).
+Модуль расчёта стипендии и рейтинга студента по заданным критериям.
 
 ## Возможности
 
